@@ -2,13 +2,13 @@
 
 Android için telefon, mesaj ve görüşme kaydı uygulaması.
 
-## [⬇ Telefon 1.13.2 sürümünü indir](https://github.com/ozdemiraltuntas/telefon-indir/raw/main/Telefon-v1.13.2.apk)
+## [⬇ Telefon 1.13.3 sürümünü indir](https://github.com/ozdemiraltuntas/telefon-indir/raw/main/Telefon-v1.13.3.apk)
 
 1 Ocak 2027 • 0,6 MB • Android 6 ve üstü
 
 **Bu sürümde yeni**
 
-- Görüşme kaydında karşı tarafın sesi çıkmayan telefonlar için altı ayrı kayıt yöntemi ve en iyisini bulan deneme.
+- Görüşme kaydı 1.13.1 sürümündeki haline döndürüldü.
 - Telefon cepteyken zilin kendiliğinden susması düzeltildi.
 - Motor modunda arayanın adı okunurken melodi de çalmaya devam ediyor.
 - Telefonu açma şeklini seçebilirsin: iki düğme, sağa kaydırma, daireyi çekme, yukarı çekme, sağa ya da sola çekme, basılı tutma, iki kez dokunma.
