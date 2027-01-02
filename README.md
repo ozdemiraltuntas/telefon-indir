@@ -2,12 +2,14 @@
 
 Android için telefon, mesaj ve görüşme kaydı uygulaması.
 
-## [⬇ Telefon 1.13.4 sürümünü indir](https://github.com/ozdemiraltuntas/telefon-indir/raw/main/Telefon-v1.13.4.apk)
+## [⬇ Telefon 1.14.0 sürümünü indir](https://github.com/ozdemiraltuntas/telefon-indir/raw/main/Telefon-v1.14.0.apk)
 
 2 Ocak 2027 • 0,6 MB • Android 6 ve üstü
 
 **Bu sürümde yeni**
 
+- Bir kişinin hangi numaralarının favorilerde görüneceğini sen seçersin. Favori sayısında sınır yok.
+- Tuş ekranında öneriler yerine son aramalar çıkıyor. İstersen ayarlardan favorilere çevirebilirsin.
 - Rehberdeki favorilerde yalnızca gerçek telefon numaraları görünüyor.
 - Görüşme kaydı 1.13.1 sürümündeki haline döndürüldü.
 - Telefon cepteyken zilin kendiliğinden susması düzeltildi.
